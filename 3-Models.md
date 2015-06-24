@@ -1,4 +1,4 @@
-There will be 6 models: 
+There will be 6 models:
 
 * **user** - manage user accounts
 * **book** - manage books
@@ -93,6 +93,7 @@ rake -T
 ```
 
 ***
+
 ### Helpfull links
 
 * [Active Record Basics](http://guides.rubyonrails.org/active_record_basics.html)

@@ -5,14 +5,14 @@ ruby 2.2.2p95 (2015-04-13 revision 50295) [x86_64-darwin14]
 ```
 If you have ruby 2.0 or older, please update it to the newest version.
 
-Lets check whether you have `rails gem`  on your system. Type in the terminal window `rails -v`. 
+Lets check whether you have `rails gem`  on your system. Type in the terminal window `rails -v`.
 Here is what I get:
 
 ```console
 Rails 4.2.1
 ```
 
-If you do not have `rails`, install it with a command `gem install rails`. 
+If you do not have `rails`, install it with a command `gem install rails`.
 
 By the way, `gem list --local` returns a list of all installed gems.
 
@@ -48,6 +48,7 @@ git ci -m 'Project init'
 ```
 
 ***
+
 ### Helpfull links
 
 * Ruby - [Ruby lang](https://www.ruby-lang.org/en/), [rbenv](https://github.com/sstephenson/rbenv), [RVM](https://rvm.io/rvm/upgrading)

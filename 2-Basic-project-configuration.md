@@ -73,8 +73,6 @@ end
 
 By default **rails** app is configured to work with **SQLite** database. But after everything is done the project will be deployed to **heroku** which prefer PostgreSQL. That is why we specified **gem 'pg'**.
 
-
-Open terminal, move to the project directory and the following commands:
 ```console
 gem install bundler
 ```
@@ -90,6 +88,7 @@ Bundle complete!
 ```
 
 ***
+
 ### Helpfull links
 
 * [Bundler](http://bundler.io/)
