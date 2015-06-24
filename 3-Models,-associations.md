@@ -75,6 +75,7 @@ rails generate model order_item order:references book:references
 ```
 
 Example of migrations folder:
+
 ![Migrations folder](https://github.com/max-borisov/ihub-bookshelf/blob/master/md/migrations-folder.png)
 
 It's time to apply migrations:
