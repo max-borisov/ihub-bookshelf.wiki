@@ -94,7 +94,7 @@ rake -T
 
 ***
 
-### Helpfull links
+### Helpful links
 
 * [Active Record Basics](http://guides.rubyonrails.org/active_record_basics.html)
 * [Active Record Migrations](http://guides.rubyonrails.org/active_record_migrations.html)

@@ -72,7 +72,7 @@ end
 
 ***
 
-### Helpfull links
+### Helpful links
 
 * [Active Record Associations](http://guides.rubyonrails.org/association_basics.html)
 * [Active Record Validations](http://guides.rubyonrails.org/active_record_validations.html)

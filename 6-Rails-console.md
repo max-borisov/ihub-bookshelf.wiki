@@ -74,7 +74,7 @@ ap User.count
 
 ***
 
-### Helpfull links
+### Helpful links
 
 * [Rails console](http://guides.rubyonrails.org/command_line.html#rails-console)
 * [Rails Console Shortcuts, Tips, and Tricks](https://pragmaticstudio.com/blog/2014/3/11/console-shortcuts-tips-tricks)

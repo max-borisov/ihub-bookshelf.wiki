@@ -89,7 +89,7 @@ Bundle complete!
 
 ***
 
-### Helpfull links
+### Helpful links
 
 * [Bundler](http://bundler.io/)
 * [Heroku](http://heroku.com/)

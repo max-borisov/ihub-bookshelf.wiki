@@ -49,7 +49,7 @@ git ci -m 'Project init'
 
 ***
 
-### Helpfull links
+### Helpful links
 
 * Ruby - [Ruby lang](https://www.ruby-lang.org/en/), [rbenv](https://github.com/sstephenson/rbenv), [RVM](https://rvm.io/rvm/upgrading)
 * Rails - [Guide](http://guides.rubyonrails.org/getting_started.html)

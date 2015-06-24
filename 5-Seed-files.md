@@ -197,7 +197,7 @@ You should get smth. like that:
 
 ***
 
-### Helpfull links
+### Helpful links
 
 * [Seed data](http://www.railszilla.com/rails-seed-data-example/rails)
 * [Faker gem](https://github.com/stympy/faker)
